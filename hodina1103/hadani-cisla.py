@@ -18,6 +18,6 @@ while tip!=tajne_cislo and pocitadlo<max_pokusu:
     
 
 if tip==tajne_cislo:
-    print(f"uhadl jsi cislo {tajne_cislo} na {pocitadlo} pokusu")
+    print(f"uhadl jsi cislo {tajne_cislo} na {pocitadlo} pokusy")
 else:
     print(f"prekrocil jsi {max_pokusu} pokusu. cislo bylo {tajne_cislo}.")
